@@ -5,6 +5,11 @@
 ## Objective 
 The objective of our project is to create a chatbot that allows users to enter prompts in natural language that help them make information queries and resolve confusions they may have when they need to interact with the School Control office of the Faculty of Mathematics; and for the chatbot to be capable of providing the requested information, giving the means to carry out the processes in case the student meets the requirements, or in cases where the information request is very specific, providing the methods to contact the School Control office to solve their problem; all of this in the same natural language.
 
+## Innovation
+Our contribution involves developing a virtual assistant specifically designed to address students questions and needs regarding the services and administrative procedures handled by School Control. 
+Unlike tools that only provide general information, our product integrates various functionalities into a single platform—including natural language queries, details on types of official certificates/documents, requirements, costs, processing times, office hours, and contact channels.
+We identified a need among students for quick and easy access to information regarding their administrative procedures, without the need to search across multiple sources or visit the office in person to resolve every question. We believe our proposal is original in the way it adapts and integrates these functionalities to the specific need of School Control.
+
 ## Project Scope 
 The scope of the project is to be able to resolve the doubts and/or needs that students of the Faculty of Mathematics may have regarding the School Control office, offering truthful, clear, and concise information about what they need, the limitations would arise at the moment of having to explain that some processes do not correspond to the School Control office but rather to other instances, since we would not have much information given that it is not the instance that corresponds to us, cases that require special attention from School Control staff such as certificates with specific data, and to a lesser extent the speed of updating the information the chatbot has.
 
@@ -26,6 +31,7 @@ The proposal is valuable because it offers students more accessible attention an
 ## Repository Structure
 
 ``` text
+Proyecto-FIS-Equipo-5
 ├── Documentation
 │   ├── Competencies
 │   │   ├── Specific-Competencies.md
@@ -41,30 +47,24 @@ The proposal is valuable because it offers students more accessible attention an
 │   │   │    ├── FR-005.md
 │   │   │    ├── FR-006.md
 │   │   │    ├── FR-007.md
-│   │   │    ├── FR-008.md
-│   │   │    ├── FR-009.md
-│   │   │    ├── FR-010.md
-│   │   │    ├── FR-011.md
-│   │   │    ├── FR-012.md
-│   │   │    ├── FR-013.md
-│   │   │    └── FR-014.md
 │   │   └── NFR
-│   │        ├── FR-001.md
-│   │        ├── FR-002.md
-│   │        ├── FR-003.md
-│   │        ├── FR-004.md
-│   │        ├── FR-005.md
-│   │        └── FR-006.md
+│   │        ├── NFR-001.md
+│   │        └── NFR-002.md
 │   ├── Design
-│   │
+│   │   └── Prototype.md
 │   ├── Use-Cases
 │   │   ├── UC-01.md
 │   │   ├── UC-02.md
 │   │   ├── UC-03.md
 │   │   └── UC-Diagram.png
-│   └── Process
-│       ├── Processes.md
-│       └── Team-Metric-and-Roles.md
+│   ├── Process
+│   │       ├── Processes.md
+│   │       └── Team-Metric-and-Roles.md
+│   ├── Changes
+│   │   ├── Artifact-Refinement.md
+│   │   └── Product-Evolution.md
+│   └──Course-Critique
+│       └── Course-Critique.md
 └── README.md
 ```
 
