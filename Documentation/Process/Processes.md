@@ -17,6 +17,7 @@ We used an **iterative approach organized in sprints**, each one closing with a 
 | --- | --- | --- | --- | --- |
 | Sprint 1 | Sep 25 - Oct 4, 2026 | 6 members | Gather requirements with School Control and write the first FR/NFR set | First delivery: initial requirements |
 | Sprint 2 | Oct 5 - Oct 30, 2026 | 6 members | Refine requirements, define use cases, sketch interfaces, prepare presentation and video | Second delivery: refined requirements, use cases and diagram, prototype, presentation |
+| Sprint 3 | Oct 30 - Nov 30 | 6 members | Prototyping, testing, and project completion |
 
 ### Sprint 1: Requirements gathering
 
@@ -30,14 +31,29 @@ We used an **iterative approach organized in sprints**, each one closing with a 
 - **Planning:** Date of the planning meeting; tasks created as GitHub Issues with the weights in the contribution metric.
 - **Activities and owners:**
 
-| Activity | Owner(s) | Evidence |
-| --- | --- | --- |
-| Review of FR/NFR: remove, add and reword | Vargas, Atencio, Hernández, Pool, Vega |  |
-| Acceptance criteria, priority justification and FR–NFR links | Same drafting members |  |
-| Use cases and use case diagram | Vega | PR / Issue links |
-| Interface prototypes | Atencio, Correa | PR / Issue links |
-| Repository organization, translations and merges | Correa, Vargas | PR / Issue links |
-| Presentation and video | Hernández, Pool, Vega | Links |
+| Activity | Owner(s) |
+| --- | --- | 
+| Review of FR/NFR: remove, add and reword | Vargas, Atencio, Hernández, Pool, Vega |
+| Acceptance criteria, priority justification and FR–NFR links | Same drafting members |
+| Use cases and use case diagram | Vega | 
+| Interface prototypes | Atencio, Correa |
+| Repository organization, translations and merges | Correa, Vargas |
+| Presentation and video | Hernández, Pool, Vega |
+
+### Sprint 3: Prototyping, testing, and project completion
+- **Planning:** Comunication via WhatsApp for task division, and Discord calls.
+- **Activities and Owners:**
+
+| Activity | Owner(s) |
+| --- | --- |
+| Review of NFR: remove | Vega |
+| Innovation: drafting | Pool |
+| Critique: Draft | Hernandez |
+| Prototype: Discord Call | Atencio, Correa |
+| Google Forms | Vargas |
+| Tests Documentation | The entire Team |
+| Presentation and video | The entire Team |
+
 
 ## 2. Process Management
 
@@ -68,6 +84,7 @@ Meeting notes are taken by Vargas, Atencio, Hernández and Pool. Conflicts or di
 | --- | --- | --- | --- |
 | First delivery | 05/Oct/2026 | Whole team | Done |
 | Second delivery | 30/Oct/2026 | Whole team | Done |
+| Tird delivery | 30/Nov/2026 | Whole team | Done |
 
 ## 3. GitHub Process
 
